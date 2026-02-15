@@ -1,0 +1,19 @@
+h1{
+    background-color: tomato;
+    border: 1px solid red;
+    padding: 20px;
+    display: inline;
+    display: flex;
+}
+
+P{
+    color: gold;
+}
+
+h1:hover{
+    background-color: gold;
+}
+
+p:hover{
+    background-color: red;
+}

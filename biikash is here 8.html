@@ -1,0 +1,103 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>chai aur code | DOM</title>
+</head>
+<body style="background-color: #212121; color:#fff;">
+    <ul class="language">
+<Li>javascript</Li>
+    </ul>
+</body>
+<script>
+     function addlanguage(langName){
+    const li = document.createElement('li')
+    li.innerHTML = `${langName}`
+    document.querySelector('.language').
+    appendChild(li)
+     }
+     addlanguage("python")
+     addlanguage("typescript")
+
+
+
+
+
+
+// +++++++++++++++++++++++++++++++++++++++below is two method create, add+++++++++++++++++++++++
+     function addOptiLanguage(langName){
+       const li = document.createElement('li')
+       li.appendChild(document.createTextNode(langName))
+       document.querySelector('.language').appendChild(li)
+     }
+     addOptiLanguage('golang')
+    //  ++++++++++++++++++++++++++++++++++edit++++++++++++++++++++++++
+
+
+
+
+   const secondLang =  document.querySelector("li:nth-child(2)") 
+// secondLang.innerHTML = "mojo" below is more optimized approach
+const newli = document.createElement('li')
+newli.textContent = "mojo"
+secondLang.replaceWith(newli)
+
+
+
+// ++++++++++++++edit+++++++++
+const firstLang = document.querySelector("li:first-child")
+firstLang.outerHTML = '<li>Typescript</li>'
+
+
+
+// ++++++++++++remove+++++++++++++
+const lastLang = document.querySelector('li:last-child')
+lastLang.remove()
+</script>
+</html> -->
+
+
+
+
+
+
+<!-- <script> -->
+    //     const sayBikash = function(){
+        //         console.log("bikash");
+                
+        //     }
+        // const changeText = function(){
+        //     document.querySelector('h1').
+        //     innerHTML = "best js series"
+        // }
+        // const changeMe = setTimeout(changeText,
+        //  2000)
+        
+        // document.querySelector('#stop'). 
+        // addEventListener('click', function(){
+        // clearTimeout(changeMe)
+        // console.log("STOPPED");
+        
+        // })
+        
+        // =++++++++++++++++++++++++++++
+        // const sayDate = function(str){
+        // console.log(str, Date.now());
+            
+        // }
+        
+        // const intervalId = setInterval(sayDate, 1000, "hi")
+        
+        // clearInterval(intervalId)
+        // java is synchrnous
+// java is single threaded langugage
+
+// execution context
+// execute one line of code at a time
+// each operation wait for last one to complete before executing
+
+// // we write two types of codes in javascript
+// // blocking code and non blocking code
+// // blocking Code  block execution
+// // non blocking code doesn't block ex

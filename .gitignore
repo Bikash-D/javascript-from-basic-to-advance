@@ -1,0 +1,5 @@
+
+.vscode/
+.codegpt/
+node_modules/
+dom.html/
